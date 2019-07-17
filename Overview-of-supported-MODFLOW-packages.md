@@ -17,10 +17,10 @@ As discussed in [issue #5](https://github.com/rogiersbart/RMODFLOW/issues/5) , t
 | ---- | ---------- | ---- | ---- | ---- | ---- | ---- |  
 | DIS | All | x | x | x |  | Spatial metadata (see [issue #4](https://github.com/rogiersbart/RMODFLOW/issues/4)) & **STARTTIME** not implemented yet|  
 | BAS6 | All | x | x | x |  | |  
-| NAM | All | x | x | x |  | Needs to be updated everytime a new package is supported by `RMODFLOW` ! |  
+| NAM | All | x | x | x |  | |  
 | MULT | All | x | x | x |  | |  
 | ZONE | All | x | x | x |  | |  
-| PVAL | All | o | o | o |  | Needs update to new input structure |  
+| PVAL | All | x | x | x |  | |  
 | LGR | LGR & OWHM |  |  |  |  | |  
 
 ## Flow packages 
@@ -29,9 +29,9 @@ As discussed in [issue #5](https://github.com/rogiersbart/RMODFLOW/issues/5) , t
 | ---- | ---------- | ---- | ---- | ---- | ---- | ---- |  
 | BCF6 | All | x | x | x |  | |  
 | LPF | All | x | x | x |  | |  
-| HUF2 | All | o | o | o |  | Needs update to new input structure |  
-| KDEP | All except CFP | o | o | o |  | Needs update to new input structure |  
-| LVDA | All except CFP | o | o | o |  | |  
+| HUF2 | All | x | x | x |  | |  
+| KDEP | All except CFP | x | x | x |  | |  
+| LVDA | All except CFP | x | x | x |  | |  
 | HFB6 | All | x | x | x |  | |  
 | UZF | All | o | o | o |  | |  
 | SWI2 | All except CFP & LGR |  |  |  |  | |  

@@ -65,7 +65,7 @@ As discussed in [issue #5](https://github.com/rogiersbart/RMODFLOW/issues/5) , t
 | Package | MF version | Create | Read | Write | Build | Comment |
 | ---- | ---------- | ---- | ---- | ---- | ---- | ---- |
 | DE4| All | x | x | x |  | |  
-| GMG | All except CFP |  |  |  |  | |  
+| GMG | All except CFP | X | X | X |  | |  
 | LMG | All | NA | NA | NA | NA | Deprecated |
 | PCG | All | x | x | x |  | |  
 | PCGN | All except CFP & NWT | o | o | o |  | |  

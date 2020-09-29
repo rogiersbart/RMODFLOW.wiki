@@ -51,8 +51,8 @@ As discussed in [issue #5](https://github.com/rogiersbart/RMODFLOW/issues/5) , t
 | EVT | All | x | x | x |  | |  
 | GHB | All | x | x | x |  | |  
 | LAK | All |  |  |  |  | |  
-| MNW1 | All |  |  |  |  | |  
-| MNW2 | All |  |  |  |  | |  
+| MNW1 | All | | | |  | |  
+| MNW2 | All | o | o | o |  | |  
 | RES | All | o | o | o |  | |  
 | RIV | All | x | x | x |  | |  
 | SFR | All | o | o | o |  | |  
@@ -79,9 +79,9 @@ As discussed in [issue #5](https://github.com/rogiersbart/RMODFLOW/issues/5) , t
 | ---- | ---------- | ---- | ---- | ---- | ---- | ---- |
 | GAGE | All |  |  |  |  | |  
 | HYD | All |  |  |  |  | |  
-| LMT6 | All | o | o | o |  | |  
+| LMT6 | All | x | x | x |  | |  
 | MNWI | All |  |  |  |  | |  
-| OC | All | x | x | x |  | Needs more user-friendly api |  
+| OC | All | x | x | x |  | |  
 
 ## Subsidence
 
